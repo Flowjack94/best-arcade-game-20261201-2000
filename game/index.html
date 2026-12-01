@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPARKDRIFT — a neon arcade arena</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #05060f;
+    overflow: hidden;
+  }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Courier New", ui-monospace, monospace;
+  }
+  #wrap { position: relative; line-height: 0; }
+  canvas {
+    width: min(96vw, calc(96vh * 1.5));
+    height: auto;
+    image-rendering: auto;
+    background: #05060f;
+    box-shadow: 0 0 60px rgba(64, 224, 255, 0.12), 0 0 140px rgba(255, 64, 180, 0.08);
+    border: 1px solid rgba(96, 240, 255, 0.25);
+    border-radius: 6px;
+  }
+  #music { display: none; }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="640"></canvas>
+  </div>
+  <audio id="music" src="audio/music-loop.wav" loop preload="auto"></audio>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
